@@ -10,7 +10,7 @@ def change():
     if master_pwd == "Adrin123":
         with open("new.txt" , "w") as f:
             f.write(y)
-        print("Password saved")
+        print("Password  HAS BEEEEEEEEN saved")
         
     
 
@@ -22,5 +22,5 @@ while True:
     elif x == "change":
         y = input("Enter a new password: ")
         change()
-        
+
     
